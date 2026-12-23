@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d3b26" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>WASM Spider Solitaire — 1/2/4 Suits (Rust + WASM)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">🕷</span>
+      <div>
+        <h1>WASM Spider Solitaire</h1>
+        <p class="subtitle">104-Card 1/2/4 Suit Spider · Rust <code>no_std</code> + WebAssembly</p>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="docs.html?doc=GDD">GDD</a>
+      <a href="docs.html?doc=SDLC">SDLC</a>
+      <a href="docs.html?doc=AGILE-SPRINTS">Agile Sprints</a>
+      <a href="docs.html?doc=COCOMO">COCOMO II</a>
+      <a href="https://github.com/Mr-Kumar-Abhishek/wasm-spider-solitaire" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main class="table-shell">
+    <section class="hud-bar">
+      <div class="stats">
+        <span>Score: <strong id="scoreVal">500</strong></span>
+        <span>Moves: <strong id="movesVal">0</strong></span>
+        <span>Runs: <strong id="runsVal">0/8</strong></span>
+        <span>Seed: <code id="seedVal">—</code></span>
+      </div>
+      <div class="controls">
+        <button id="btnSuits" class="btn small" type="button">1 Suit</button>
+        <button id="btnDealRow" class="btn small" type="button">Deal (5)</button>
+        <button id="btnNewDeal" class="btn primary small" type="button">New Deal</button>
+        <button id="btnCopySeed" class="btn small" type="button">Share Seed</button>
+      </div>
+    </section>
+
+    <div id="winBanner" class="win-banner hidden">🏆 All 8 K–A runs completed! You won Spider Solitaire!</div>
+    <div id="msgBanner" class="msg-banner hidden">Fill empty columns before dealing a new row!</div>
+
+    <section id="tableauRow" class="tableau-row" aria-label="10-column Spider Tableau"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
